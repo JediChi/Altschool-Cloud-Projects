@@ -4,96 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <title>Classic Jollof Rice Recipe</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
-            background: linear-gradient(135deg, #fff8f2, #ffe9d6);
-            color: #2f2f2f;
-        }
-
-        .page {
-            max-width: 900px;
-            margin: 32px auto;
-            padding: 0 20px 24px;
-        }
-
-        .card {
-            background-color: #ffffff;
-            border-radius: 14px;
-            padding: 22px;
-            margin-bottom: 20px;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-        }
-
-        header.card {
-            background: linear-gradient(120deg, #b83b1f, #e4682f);
-            color: #ffffff;
-        }
-
-        h1,
-        h2 {
-            margin-top: 0;
-        }
-
-        h1 {
-            margin-bottom: 8px;
-            font-size: 2rem;
-        }
-
-        h2 {
-            color: #9a2f1c;
-            border-bottom: 2px solid #f2d2be;
-            padding-bottom: 6px;
-            margin-bottom: 14px;
-        }
-
-        .details-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(200px, 1fr));
-            gap: 10px 24px;
-        }
-
-        img {
-            width: 100%;
-            max-width: 420px;
-            height: auto;
-            display: block;
-            margin: 10px auto 0;
-            border-radius: 12px;
-            border: 3px solid #f3d5c3;
-        }
-
-        ul,
-        ol {
-            margin: 0;
-            padding-left: 22px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        mark {
-            background-color: #ffe88f;
-            padding: 1px 4px;
-            border-radius: 4px;
-        }
-
-        a {
-            color: #b83b1f;
-            font-weight: bold;
-        }
-
-        a:hover {
-            color: #8f2e18;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <main class="page">
+        <!-- Recipe Header Section -->
         <header class="card">
             <h1>Classic Jollof Rice</h1>
             <p>
@@ -102,7 +18,8 @@
             </p>
         </header>
 
-        <section class="card">
+        <!-- Recipe Overview Section -->
+        <section class="card" id="recipe-details">
             <h2>Recipe Details</h2>
             <div class="details-grid">
                 <p><strong>Prep Time:</strong> 15 minutes</p>
@@ -113,13 +30,15 @@
         </section>
 
 
-        <section class="card">
+        <!-- Recipe Image Section -->
+        <section class="card" id="dish-preview">
             <h2>Dish Preview</h2>
             <img src="jollof-rice.jpg" alt="A realistic photo of a plate of classic jollof rice" width="420"
                 height="280">
         </section>
 
-        <section class="card">
+        <!-- Ingredients Section -->
+        <section class="card" id="ingredients">
             <h2>Ingredients</h2>
             <ul>
                 <li>2 cups long-grain parboiled rice</li>
@@ -135,7 +54,8 @@
             </ul>
         </section>
 
-        <section class="card">
+        <!-- Instructions Section -->
+        <section class="card" id="instructions">
             <h2>Instructions</h2>
             <ol>
                 <li>Wash the rice thoroughly and set aside.</li>
@@ -149,7 +69,8 @@
         </section>
 
 
-        <section class="card">
+        <!-- Tips and Notes Section -->
+        <section class="card" id="tips">
             <h2>Tips / Notes</h2>
             <p>
                 For a smoky party-style flavor, allow the rice to steam on very low heat
@@ -158,7 +79,8 @@
         </section>
 
 
-        <section class="card">
+        <!-- Bonus Section -->
+        <section class="card" id="nutrition">
             <h2>Nutrition Facts (Per Serving)</h2>
             <p>Estimated: 420 kcal, 8g protein, 65g carbs, 12g fat.</p>
             <p>
